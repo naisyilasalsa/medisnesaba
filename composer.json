@@ -1,0 +1,10 @@
+{
+    "name": "user/pmr",
+    "description": "composer require phpoffice/phpspreadsheet",
+    "autoload": {
+        "psr-4": {
+            "User\\Pmr\\": "src/"
+        }
+    },
+    "require": {}
+}
